@@ -30,6 +30,12 @@
    STATIC_URL = '/ static /'
    STATICFILES_DIRS = [os.path.join (BASE_DIR, 'static'),]
 
+   LANGUAGE_CODE = 'en'
+
+   LANGUAGES = (
+        ('en', 'English'),
+   )
+
 Install Dependencies ::
 
    pip install -r req.txt
