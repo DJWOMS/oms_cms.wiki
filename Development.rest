@@ -1,4 +1,5 @@
-Fork or clone the repository. Create the file oms_cms/config/local_settings.py and register the connection to the database.
+- Fork or clone the repository. 
+- Create the file oms_cms/config/local_settings.py and register the connection to the database.
 
 .. code-block :: python
 
