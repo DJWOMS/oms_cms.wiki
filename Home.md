@@ -1,4 +1,3 @@
-OMS cms проект который находиться в стадии разработки. 
-Буду рад если Вы поддержите проект. 
+OMS cms is a project that is under development. I will be glad if you support the project.
 
-Если вы создали проект на основе oms можете поделиться ссылкой. 
+If you created a project based on oms you can share the link.
